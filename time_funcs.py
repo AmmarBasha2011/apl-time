@@ -34,7 +34,7 @@ TIME_PROPS = {
 }
 
 # Combined pattern for functions (with parens)
-TIME_PATTERN = "(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(TIME_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
+TIME_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(TIME_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
 
 # Pattern for properties (word boundary, no parens)
 TIME_PROP_PATTERN = r"(?<!\w)(" + "|".join(sorted(TIME_PROPS.keys(), key=len, reverse=True)) + r")(?!\s*\()(?!\w)"
@@ -71,5 +71,5 @@ TIME_HELP = [
 
 # Import detection
 IMPORT_NAME = "time"
-IMPORT_CHECK = "(time\.|datetime\.)"
+IMPORT_CHECK = r"(time\.|datetime\.)"
 IMPORT_STATEMENT = "import time, datetime"
