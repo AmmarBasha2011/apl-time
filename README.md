@@ -40,6 +40,13 @@
 | `دقيقة_الآن` | `datetime.datetime.now().minute` | خاصية |
 | `ثانية_الآن` | `datetime.datetime.now().second` | خاصية |
 | `يوم_أسبوع_الآن` | `datetime.datetime.now().weekday()` | خاصية |
+| `الآن` | `datetime.datetime.now` | دالة |
+| `اليوم` | `datetime.date.today` | دالة |
+| `تاريخ_ووقت` | `datetime.datetime` | دالة |
+| `وقت_رتيب` | `time.monotonic` | دالة |
+| `وقت_عملية` | `time.process_time` | دالة |
+| `وقت_فقط` | `datetime.time` | دالة |
+| `وقت_نومي` | `time.sleep` | دالة |
 
 ## الملفات
 

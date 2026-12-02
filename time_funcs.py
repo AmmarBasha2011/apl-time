@@ -20,6 +20,13 @@ TIME_FUNCS = {
     # time formatting - تنسيق الوقت
     "تنسيق_وقت": "time.strftime",
     "تحليل_وقت": "time.strptime",
+    "الآن": "datetime.datetime.now",
+    "اليوم": "datetime.date.today",
+    "تاريخ_ووقت": "datetime.datetime",
+    "وقت_رتيب": "time.monotonic",
+    "وقت_عملية": "time.process_time",
+    "وقت_فقط": "datetime.time",
+    "وقت_نومي": "time.sleep",
 }
 
 # Properties - no parentheses needed
